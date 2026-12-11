@@ -2,26 +2,24 @@
 
 Revisión del 10 de diciembre de 2026. El sitio reúne la presentación profesional, las áreas de práctica, la agenda y la ubicación para personas que buscan asesoría o representación judicial.
 
-## Fuentes
+## Fuentes de la práctica profesional
 
-- [Instagram de Clara Cáceres](https://www.instagram.com/abogadaclaracaceres/). Perfil, publicaciones fijadas y recientes, descripción de la representación ante tribunales, temas de familia, derecho laboral y civil, atención virtual y dirección. El perfil mostraba aproximadamente 10,2 mil seguidores durante la revisión. El sitio enlaza al perfil.
+- [Perfil profesional en Encuadrado](https://encuadrado.com/p/abogada-clara-caceres). Fuente de la biografía, familia, divorcios, laboral, herencias y civil, y de la oficina en Chorrillos 778, oficina 10, Quilpué.
 - [Enlace de la biografía](https://enc.do/abogada-clara-caceres). Fuente del WhatsApp profesional +56 9 7527 0618 y de los accesos a las tres modalidades.
-- [Perfil profesional en Encuadrado](https://encuadrado.com/p/abogada-clara-caceres). Biografía, familia, divorcios, laboral, herencias y civil. Oficina en Chorrillos 778, oficina 10, Quilpué. Galería de tres imágenes, dos de ellas coincidentes en contenido con las fotos de las publicaciones seleccionadas.
-- [Presencial](https://encuadrado.com/p/abogada-clara-caceres/s/asesoria-presencial), [online](https://encuadrado.com/p/abogada-clara-caceres/s/asesoria-online) y [sobrecupo](https://encuadrado.com/p/abogada-clara-caceres/s/asesoria-sobrecupo). Consulta presencial y online a $36.000 CLP cada una. Sobrecupo online en horario de tarde a $50.000 CLP. Cada sesión dura 40 minutos. Las condiciones de sobrecupo se resumieron a partir de la ficha oficial.
-- [Ubicación publicada en la ficha](https://www.google.com/maps/search/?api=1&query=-33.0464166%2C-71.4374358).
+- [Presencial](https://encuadrado.com/p/abogada-clara-caceres/s/asesoria-presencial), [online](https://encuadrado.com/p/abogada-clara-caceres/s/asesoria-online) y [sobrecupo](https://encuadrado.com/p/abogada-clara-caceres/s/asesoria-sobrecupo). Consulta presencial y online a $36.000 CLP cada una. Sobrecupo online en horario de tarde a $50.000 CLP. Cada sesión dura 40 minutos.
+- [Ubicación publicada en la ficha](https://www.google.com/maps/search/?api=1&query=-33.0464166%2C-71.4374358). El mapa interactivo y el botón de indicaciones usan las mismas coordenadas.
+- [Perfil profesional en Instagram](https://www.instagram.com/abogadaclaracaceres/). Fuente de contexto para la presentación de su práctica y su atención en tribunal.
 
-## Fotografías
+## Referencias de diseño y contenido
 
-| Archivo | Origen | Edición |
-| --- | --- | --- |
-| `clara-portada.webp` | [Retrato del perfil de Encuadrado](https://encuadrado.com/p/abogada-clara-caceres) | ImageGen integrado para retirar la señalética y sustituir el muro por piedra cálida. La solicitud de edición pidió conservar identidad, expresión, postura, pelo, ropa y bolso. El archivo editado se optimizó en WebP. |
-| `clara-vina.webp` | [Audiencia en Viña del Mar](https://www.instagram.com/abogadaclaracaceres/p/DV1l-mhieOz/) | ImageGen integrado para retirar los adhesivos de redes y las letras de la pared. La solicitud de edición pidió reconstruir la superficie y conservar a Clara, el encuadre y el entorno de la foto. |
-| `clara-quilpue.webp` | [Audiencias en la provincia de Marga Marga](https://www.instagram.com/abogadaclaracaceres/p/C1ndlK4P-fD/) | Adaptación a WebP y encuadre en el sitio. |
-| `clara-limache.webp` | [Tribunal de Limache](https://www.instagram.com/abogadaclaracaceres/p/C7eYYmxg1hA/) | Redimensionado a 1080 píxeles y adaptación a WebP. |
-| `audiencias.webp` | [Galería oficial de Encuadrado](https://encuadrado.com/p/abogada-clara-caceres) | Adaptación a WebP. La foto muestra un pasillo durante una jornada de trabajo. |
+- [Preguntas frecuentes de Estrella Concha](https://estrellaconcha.cl/faq.html). Referencia para responder dudas sobre la primera consulta, la atención remota y la preparación.
+- [Preguntas frecuentes de Clark, Fuentes & NUN](https://cfnabogados.cl/preguntas-frecuentes/). Referencia para distinguir los antecedentes que pueden servir según el área.
+- [Agenda de Jorge Valería & Vergara Asociados](https://abogadosenquilpue.cl/agendar). Referencia local para hacer visibles las modalidades y facilitar el acceso a la reserva.
 
-## Dirección visual
+Las referencias orientaron la selección y la estructura de las preguntas. Las modalidades, precios y condiciones de Clara proceden de su agenda. La guía describe cómo preparar una conversación y qué documentos pueden ayudar según el caso.
 
-La práctica en tribunales y el trato directo orientan el diseño. La portada combina un retrato enmarcado en arco, ciruela oscura y tonos de piedra y ámbar. La tipografía de títulos es Instrument Serif y la de lectura es DM Sans. El monograma de iniciales es un recurso gráfico propio de la versión web. El recorrido prioriza la consulta, las áreas y las reservas directas, con animación de entrada y ampliación de fotos. Los precios se muestran en pesos chilenos.
+## Dirección visual y carga
 
-La presencia profesional se apoya en fotos de trabajo. Se evitó trasladar comentarios personales, plazos de causas o valoraciones divergentes de directorios al sitio.
+La firma tipográfica usa el nombre completo, con el apellido en cursiva y una línea vertical ámbar. Los títulos mantienen Instrument Serif y la lectura usa DM Sans.
+
+El retrato de portada procede del [perfil profesional en Encuadrado](https://encuadrado.com/p/abogada-clara-caceres). En la primera versión se usó ImageGen para retirar la señalética, con instrucciones de conservar identidad, expresión, postura, pelo, ropa y bolso. Esta versión conserva un solo retrato y sirve una variante WebP de 520 px o de 900 px según la pantalla. Las preguntas frecuentes abren con HTML nativo y el mapa se carga al acercarse a Contacto.

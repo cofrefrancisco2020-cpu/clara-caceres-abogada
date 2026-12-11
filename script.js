@@ -2,7 +2,7 @@
 
 const menuButton = document.querySelector(".menu-button");
 const siteNav = document.querySelector(".site-nav");
-const compactScreen = window.matchMedia("(max-width: 760px)");
+const compactScreen = window.matchMedia("(max-width: 880px)");
 
 function setMenu(open) {
   siteNav.dataset.collapsed = String(!open);
@@ -35,49 +35,6 @@ document.addEventListener("keydown", (event) => {
     menuButton.focus();
   }
 });
-
-const lightbox = document.querySelector(".lightbox");
-const galleryPhotos = [...document.querySelectorAll(".gallery-photo")];
-const lightboxImage = lightbox.querySelector("img");
-const lightboxCaption = lightbox.querySelector("figcaption");
-const closeGallery = lightbox.querySelector(".lightbox-close");
-let activePhoto = 0;
-let galleryOpener = null;
-
-function showPhoto(index) {
-  activePhoto = (index + galleryPhotos.length) % galleryPhotos.length;
-  const photo = galleryPhotos[activePhoto];
-  lightboxImage.src = photo.href;
-  lightboxImage.alt = photo.querySelector("img").alt;
-  lightboxCaption.textContent = photo.dataset.caption;
-}
-
-if (typeof lightbox.showModal === "function") {
-  galleryPhotos.forEach((photo, index) => {
-    photo.addEventListener("click", (event) => {
-      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-      event.preventDefault();
-      galleryOpener = photo;
-      showPhoto(index);
-      lightbox.showModal();
-      closeGallery.focus();
-    });
-  });
-  closeGallery.addEventListener("click", () => lightbox.close());
-  lightbox.querySelector(".lightbox-previous").addEventListener("click", () => showPhoto(activePhoto - 1));
-  lightbox.querySelector(".lightbox-next").addEventListener("click", () => showPhoto(activePhoto + 1));
-  lightbox.addEventListener("close", () => galleryOpener?.focus());
-  lightbox.addEventListener("keydown", (event) => {
-    if (event.key === "ArrowLeft") showPhoto(activePhoto - 1);
-    if (event.key === "ArrowRight") showPhoto(activePhoto + 1);
-  });
-  lightbox.addEventListener("click", (event) => {
-    if (event.target !== lightbox) return;
-    const bounds = lightbox.getBoundingClientRect();
-    if (event.clientX < bounds.left || event.clientX > bounds.right ||
-        event.clientY < bounds.top || event.clientY > bounds.bottom) lightbox.close();
-  });
-}
 
 if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
   const observer = new IntersectionObserver((entries) => {

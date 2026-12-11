@@ -10,12 +10,12 @@
   <meta property="og:locale" content="es_CL">
   <meta property="og:title" content="Clara Cáceres | Abogada en Quilpué y online">
   <meta property="og:description" content="Asesoría y defensa en derecho de familia, laboral y civil. Agenda una consulta presencial en Quilpué o por videollamada.">
-  <meta property="og:image" content="https://clara-caceres-abogada.vercel.app/assets/clara-portada.webp">
+  <meta property="og:image" content="https://clara-caceres-abogada.vercel.app/assets/clara-portada-900.webp">
   <meta property="og:image:alt" content="Retrato de la abogada Clara Cáceres">
   <meta property="og:url" content="https://clara-caceres-abogada.vercel.app/">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://clara-caceres-abogada.vercel.app/">
-  <link rel="icon" href="./assets/icon.svg" type="image/svg+xml">
+  <link rel="icon" href="./assets/identidad.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
@@ -27,10 +27,11 @@
       "@type": "LegalService",
       "name": "Abogada Clara Cáceres",
       "url": "https://clara-caceres-abogada.vercel.app/",
-      "image": "https://clara-caceres-abogada.vercel.app/assets/clara-portada.webp",
+      "image": "https://clara-caceres-abogada.vercel.app/assets/clara-portada-900.webp",
       "telephone": "+56 9 7527 0618",
       "address": {"@type": "PostalAddress", "streetAddress": "Chorrillos 778, oficina 10", "addressLocality": "Quilpué", "addressRegion": "Valparaíso", "addressCountry": "CL"},
-      "sameAs": ["https://www.instagram.com/abogadaclaracaceres/", "https://encuadrado.com/p/abogada-clara-caceres"]
+      "geo": {"@type": "GeoCoordinates", "latitude": -33.0464166, "longitude": -71.4374358},
+      "sameAs": ["https://encuadrado.com/p/abogada-clara-caceres"]
     }
   </script>
 </head>
@@ -53,10 +54,10 @@
   <a class="skip" href="#contenido">Saltar al contenido</a>
   <header class="site-header" id="inicio">
     <div class="shell header-layout">
-      <a class="wordmark" href="#inicio" aria-label="Clara Cáceres, inicio"><span class="monogram" aria-hidden="true">CC</span><span>Clara Cáceres<small>Abogada litigante</small></span></a>
+      <a class="wordmark" href="#inicio" aria-label="Clara Cáceres, inicio"><span>Clara <em>Cáceres</em></span><small>Abogada litigante</small></a>
       <button class="menu-button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú" hidden><svg class="icon"><use href="#i-menu"/></svg></button>
       <nav class="site-nav" id="menu" aria-label="Navegación principal">
-        <a href="#sobre-mi">Sobre mí</a><a href="#areas">Áreas de práctica</a><a href="#contacto">Contacto</a>
+        <a href="#sobre-mi">Sobre mí</a><a href="#areas">Áreas de práctica</a><a href="#preguntas">Preguntas frecuentes</a><a href="#contacto">Contacto</a>
         <a class="button button-outline" href="#asesorias">Agenda tu consulta <svg class="icon"><use href="#i-up"/></svg></a>
       </nav>
     </div>
@@ -74,11 +75,11 @@
           </div>
         </div>
         <figure class="hero-portrait">
-          <img src="./assets/clara-portada.webp" width="1008" height="1344" fetchpriority="high" alt="Clara Cáceres, abogada litigante, con abrigo camel">
+          <img src="./assets/clara-portada-900.webp" srcset="./assets/clara-portada-520.webp 520w, ./assets/clara-portada-900.webp 900w" sizes="(max-width: 440px) calc(100vw - 60px), (max-width: 880px) min(88vw, 416px), (max-width: 1440px) 36vw, 500px" width="900" height="1200" fetchpriority="high" alt="Clara Cáceres, abogada litigante, con abrigo camel">
           <figcaption><span>Clara Cáceres</span><small>Asesoría y representación judicial</small></figcaption>
         </figure>
       </div>
-      <div class="hero-foot"><div class="shell hero-foot-layout"><span><svg class="icon"><use href="#i-pin"/></svg> Chorrillos 778, oficina 10 · Quilpué</span><span><svg class="icon"><use href="#i-video"/></svg> Atención online en todo Chile</span></div></div>
+      <div class="hero-foot"><div class="shell hero-foot-layout"><a href="#ubicacion"><svg class="icon"><use href="#i-pin"/></svg> Chorrillos 778, oficina 10 · Quilpué</a><span><svg class="icon"><use href="#i-video"/></svg> Atención online en todo Chile</span></div></div>
     </section>
 
     <section class="section shell" id="areas" aria-labelledby="areas-titulo">
@@ -94,13 +95,14 @@
     </section>
 
     <section class="about section" id="sobre-mi" aria-labelledby="sobre-titulo">
-      <div class="shell about-layout">
-        <div class="about-image reveal"><img src="./assets/clara-vina.webp" width="900" height="1200" loading="lazy" decoding="async" alt="Clara Cáceres durante una jornada de audiencias en Viña del Mar"></div>
-        <div class="about-copy reveal">
-          <p class="eyebrow">Sobre mí</p><h2 id="sobre-titulo">Clara Cáceres</h2>
+      <div class="shell about-layout reveal">
+        <div>
+          <p class="eyebrow">Sobre mí</p><h2 id="sobre-titulo">Clara <em>Cáceres</em></h2>
+        </div>
+        <div class="about-copy">
           <p>Soy abogada litigante y trabajo en causas de familia, laborales y civiles. Atiendo en Quilpué y también me reúno por videollamada con personas de otras ciudades.</p>
-          <p>En la primera consulta escucho tu situación, reviso los antecedentes y te explico las opciones que podemos evaluar. Si tu caso requiere representación judicial, podemos conversar sobre los siguientes pasos.</p>
-          <a class="quiet-link" href="#asesorias">Conoce las modalidades de atención <svg class="icon"><use href="#i-right"/></svg></a>
+          <p>Mi trabajo incluye orientar antes de tomar una decisión y representar a mis clientes ante tribunales. En la primera reunión revisamos qué necesita tu caso y qué podemos hacer a continuación.</p>
+          <a class="quiet-link" href="#preguntas">Cómo preparar tu consulta <svg class="icon"><use href="#i-right"/></svg></a>
         </div>
       </div>
     </section>
@@ -114,7 +116,7 @@
         <div class="booking-grid reveal">
           <article class="booking-card">
             <svg class="icon"><use href="#i-pin"/></svg><h3>Presencial</h3>
-            <p class="booking-description">Reúnete conmigo en la oficina de Quilpué para revisar tu situación y tus antecedentes.</p>
+            <p class="booking-description">Revisemos tu caso en mi oficina en <a href="#ubicacion">Chorrillos 778, oficina 10, Quilpué</a>.</p>
             <div class="booking-price"><strong>$36.000</strong> <span>CLP <span aria-hidden="true">·</span> 40 min</span></div>
             <a class="button button-dark" href="https://encuadrado.com/p/abogada-clara-caceres/s/asesoria-presencial" aria-label="Ver horas para la asesoría presencial">Ver horas <svg class="icon"><use href="#i-up"/></svg></a>
           </article>
@@ -138,40 +140,68 @@
       </div>
     </section>
 
-    <section class="section shell" id="galeria" aria-labelledby="galeria-titulo">
-      <div class="section-heading reveal">
-        <div><p class="eyebrow">Galería</p><h2 id="galeria-titulo">Mi trabajo <em>en tribunales.</em></h2></div>
-        <a class="quiet-link" href="https://www.instagram.com/abogadaclaracaceres/">Ver Instagram <svg class="icon"><use href="#i-up"/></svg></a>
-      </div>
-      <div class="gallery-grid reveal">
-        <figure><a class="gallery-photo" href="./assets/clara-quilpue.webp" data-caption="Jornada de audiencias en la provincia de Marga Marga" aria-label="Ampliar foto de la jornada de audiencias en Marga Marga"><img src="./assets/clara-quilpue.webp" alt="Clara Cáceres ante un tribunal en la provincia de Marga Marga" width="976" height="1220" loading="lazy" decoding="async"><span><svg class="icon"><use href="#i-plus"/></svg></span></a><figcaption>Jornada de audiencias en Marga Marga</figcaption></figure>
-        <figure><a class="gallery-photo" href="./assets/clara-limache.webp" data-caption="Jornada en el tribunal de Limache" aria-label="Ampliar foto de la jornada en Limache"><img src="./assets/clara-limache.webp" alt="Clara Cáceres frente al tribunal de Limache, junto a la bandera chilena" width="1080" height="1080" loading="lazy" decoding="async"><span><svg class="icon"><use href="#i-plus"/></svg></span></a><figcaption>Tribunal de Limache</figcaption></figure>
-        <figure><a class="gallery-photo" href="./assets/audiencias.webp" data-caption="Pasillo de tribunales durante una jornada de trabajo" aria-label="Ampliar foto del pasillo de tribunales"><img src="./assets/audiencias.webp" alt="Pasillo de tribunales visto desde un puesto de trabajo" width="828" height="1104" loading="lazy" decoding="async"><span><svg class="icon"><use href="#i-plus"/></svg></span></a><figcaption>Una jornada en tribunales</figcaption></figure>
+    <section class="section shell" id="preguntas" aria-labelledby="preguntas-titulo">
+      <div class="faq-layout">
+        <div>
+          <h2 id="preguntas-titulo">Preguntas <em>frecuentes.</em></h2>
+          <div class="preparation" id="prepara-tu-consulta">
+            <h3>Prepara tu consulta</h3>
+            <p>Anota las fechas importantes, qué quieres resolver y las dudas que te gustaría aclarar. Si los tienes a mano, reúne antecedentes según tu caso.</p>
+            <dl>
+              <div><dt>Familia</dt><dd>Acuerdos de mediación, resoluciones y certificados relacionados.</dd></div>
+              <div><dt>Laboral</dt><dd>Contrato, liquidaciones, carta de despido o finiquito.</dd></div>
+              <div><dt>Civil o herencias</dt><dd>Contratos, escrituras o antecedentes de los bienes involucrados.</dd></div>
+            </dl>
+          </div>
+        </div>
+        <div class="faq-list">
+          <details name="consultas" open>
+            <summary>¿Qué incluye la primera asesoría? <svg class="icon"><use href="#i-plus"/></svg></summary>
+            <p>En 40 minutos me cuentas tu situación, revisamos los antecedentes disponibles y conversamos sobre las opciones y próximos pasos. La consulta tiene el valor publicado para la <a href="#asesorias">modalidad que elijas</a>.</p>
+          </details>
+          <details name="consultas">
+            <summary>¿Puedo consultar si todavía me faltan documentos? <svg class="icon"><use href="#i-plus"/></svg></summary>
+            <p>Sí. Trae lo que tengas y un resumen de lo ocurrido. Durante la reunión podemos identificar qué antecedentes faltan y cuáles conviene reunir primero.</p>
+          </details>
+          <details name="consultas">
+            <summary>¿Qué hago si recibí una citación o notificación? <svg class="icon"><use href="#i-plus"/></svg></summary>
+            <p>Ten a mano la notificación completa, la fecha en que la recibiste y el número de causa, si aparece. Si tienes una audiencia próxima, indica la fecha al <a href="https://wa.me/56975270618">consultar por WhatsApp</a> para revisar disponibilidad.</p>
+          </details>
+          <details name="consultas">
+            <summary>¿Puedo atenderme si vivo fuera de Quilpué? <svg class="icon"><use href="#i-plus"/></svg></summary>
+            <p>Sí. La <a href="#asesorias">asesoría online</a> se realiza por videollamada desde cualquier ciudad de Chile. Ten a mano tus documentos para revisarlos durante la reunión.</p>
+          </details>
+          <details name="consultas">
+            <summary>¿Cómo se coordina la representación en tribunales? <svg class="icon"><use href="#i-plus"/></svg></summary>
+            <p>La asesoría es el primer paso para conocer tu caso. Si necesitas representación judicial, en la reunión podemos conversar sobre el alcance del trabajo y cómo coordinarla.</p>
+          </details>
+          <a class="quiet-link" href="https://wa.me/56975270618">Resolver otra duda por WhatsApp <svg class="icon"><use href="#i-up"/></svg></a>
+        </div>
       </div>
     </section>
 
     <section class="contact section" id="contacto" aria-labelledby="contacto-titulo">
-      <div class="shell contact-layout reveal">
-        <div><p class="eyebrow">Contacto</p><h2 id="contacto-titulo">Conversemos<br> <em>sobre tu caso.</em></h2></div>
-        <div class="contact-info">
-          <address><svg class="icon"><use href="#i-pin"/></svg><div><h3>Oficina en Quilpué</h3><p>Chorrillos 778, oficina 10<br>Quilpué, Región de Valparaíso</p><a class="quiet-link" href="https://www.google.com/maps/search/?api=1&amp;query=-33.0464166%2C-71.4374358">Cómo llegar <svg class="icon"><use href="#i-up"/></svg></a></div></address>
-          <div class="contact-row"><svg class="icon"><use href="#i-chat"/></svg><div><h3>WhatsApp</h3><p>+56 9 7527 0618</p><a class="quiet-link" href="https://wa.me/56975270618">Escríbeme por WhatsApp <svg class="icon"><use href="#i-up"/></svg></a></div></div>
+      <div class="shell contact-layout">
+        <div>
+          <p class="eyebrow">Contacto</p><h2 id="contacto-titulo">Conversemos<br> <em>sobre tu caso.</em></h2>
+          <div class="contact-info">
+            <address><svg class="icon"><use href="#i-pin"/></svg><div><h3>Oficina en Quilpué</h3><p>Chorrillos 778, oficina 10<br>Quilpué, Región de Valparaíso</p><a class="quiet-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=-33.0464166%2C-71.4374358">Cómo llegar <svg class="icon"><use href="#i-up"/></svg></a></div></address>
+            <div class="contact-row"><svg class="icon"><use href="#i-chat"/></svg><div><h3>WhatsApp</h3><p>+56 9 7527 0618</p><a class="quiet-link" href="https://wa.me/56975270618">Escríbeme por WhatsApp <svg class="icon"><use href="#i-up"/></svg></a></div></div>
+          </div>
         </div>
+        <figure class="office-map" id="ubicacion">
+          <iframe title="Mapa de la oficina en Chorrillos 778, Quilpué" src="https://www.google.com/maps?q=-33.0464166%2C-71.4374358&amp;z=16&amp;output=embed" width="640" height="420" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+          <figcaption><svg class="icon"><use href="#i-pin"/></svg> Chorrillos 778, oficina 10 · Quilpué</figcaption>
+        </figure>
       </div>
     </section>
   </main>
   <footer class="site-footer">
     <div class="shell footer-layout">
-      <a class="wordmark" href="#inicio"><span class="monogram" aria-hidden="true">CC</span><span>Clara Cáceres<small>Abogada litigante</small></span></a>
+      <a class="wordmark" href="#inicio"><span>Clara <em>Cáceres</em></span><small>Abogada litigante</small></a>
       <p>© 2026 Clara Cáceres</p>
-      <nav aria-label="Enlaces de contacto"><a href="https://www.instagram.com/abogadaclaracaceres/">Instagram</a><a href="https://encuadrado.com/p/abogada-clara-caceres">Encuadrado</a></nav>
+      <nav aria-label="Enlaces del sitio"><a href="#preguntas">Preguntas frecuentes</a><a href="#asesorias">Reserva una hora</a></nav>
     </div>
   </footer>
-  <dialog class="lightbox" aria-label="Galería ampliada">
-    <button class="lightbox-close icon-button" type="button" aria-label="Cerrar galería"><svg class="icon"><use href="#i-close"/></svg></button>
-    <button class="lightbox-previous icon-button" type="button" aria-label="Foto anterior"><svg class="icon"><use href="#i-right"/></svg></button>
-    <figure><img alt=""><figcaption aria-live="polite"></figcaption></figure>
-    <button class="lightbox-next icon-button" type="button" aria-label="Foto siguiente"><svg class="icon"><use href="#i-right"/></svg></button>
-  </dialog>
 </body>
 </html>
