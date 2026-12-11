@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#292027"/>
+  <circle cx="32" cy="32" r="24" fill="none" stroke="#e7c99e"/>
+  <text x="31" y="41" fill="#e7c99e" font-family="Georgia, serif" font-style="italic" font-size="26" text-anchor="middle" letter-spacing="-3">CC</text>
+</svg>
