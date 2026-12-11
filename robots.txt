@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://clara-caceres-abogada.vercel.app/sitemap.xml
