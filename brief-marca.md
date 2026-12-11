@@ -22,4 +22,8 @@ Las referencias orientaron la selección y la estructura de las preguntas. Las m
 
 La firma tipográfica usa el nombre completo, con el apellido en cursiva y una línea vertical ámbar. Los títulos mantienen Instrument Serif y la lectura usa DM Sans.
 
-El retrato de portada procede del [perfil profesional en Encuadrado](https://encuadrado.com/p/abogada-clara-caceres). En la primera versión se usó ImageGen para retirar la señalética, con instrucciones de conservar identidad, expresión, postura, pelo, ropa y bolso. Esta versión conserva un solo retrato y sirve una variante WebP de 520 px o de 900 px según la pantalla. Las preguntas frecuentes abren con HTML nativo y el mapa se carga al acercarse a Contacto.
+El retrato de portada procede del [perfil profesional en Encuadrado](https://encuadrado.com/p/abogada-clara-caceres). En la primera versión se usó ImageGen para retirar la señalética, con instrucciones de conservar identidad, expresión, postura, pelo, ropa y bolso. Se sirve una variante WebP de 520 px o de 900 px según la pantalla.
+
+El retrato de «Sobre mí» parte de una [foto de Clara en una jornada de audiencias en Viña del Mar](https://www.instagram.com/abogadaclaracaceres/p/DV1l-mhieOz/). Con ImageGen se limpiaron la señalética y los textos superpuestos, se reencuadró la foto y se ajustó la iluminación con instrucciones de conservar el rostro, la expresión, la postura y la vestimenta. Se sirve en WebP de 440 px u 800 px y se solicita con prioridad baja, para que esté disponible al llegar a la sección.
+
+Las preguntas frecuentes abren con HTML nativo y el mapa se carga al acercarse a Contacto.

@@ -89,11 +89,14 @@ h3 { font-size: clamp(1.95rem, 3.2vw, 2.85rem); }
 .practice > .icon, .booking-card > .icon { width: 2rem; height: 2rem; color: var(--wine); margin-bottom: 1.05rem; }
 .practice p { color: var(--muted); margin-top: .75rem; max-width: 34ch; }
 .about { background: var(--linen); }
-.about-layout { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1fr); align-items: start; gap: 1.6rem clamp(2rem, 8vw, 8rem); }
-.about-copy { border-top: 1px solid var(--rule); padding-top: 1.25rem; }
-.about-copy p { color: var(--muted); max-width: 53ch; }
+.about-layout { display: grid; grid-template-columns: minmax(0, .78fr) minmax(0, 1fr); grid-template-areas: "portrait copy"; align-items: center; gap: 2rem clamp(2rem, 7vw, 7rem); }
+.about-copy { grid-area: copy; }
+.about-copy h2 { margin-bottom: 1.25rem; }
+.about-copy p:not(.eyebrow) { color: var(--muted); max-width: 53ch; }
 .about-copy p + p { margin-top: 1rem; }
 .about-copy .quiet-link { margin-top: 1.35rem; }
+.about-portrait { grid-area: portrait; width: min(100%, 25rem); }
+.about-portrait img { aspect-ratio: 4 / 5; height: auto; object-fit: cover; border-radius: .35rem; }
 
 .booking { background: var(--plum); color: var(--paper); }
 .booking .eyebrow, .booking h2 em { color: var(--gold); }
@@ -171,6 +174,7 @@ h3 { font-size: clamp(1.95rem, 3.2vw, 2.85rem); }
   .hero-portrait { width: min(88%, 26rem); justify-self: center; }
   .hero-portrait figcaption { left: -.62rem; }
   .section-heading, .about-layout, .contact-layout, .faq-layout { grid-template-columns: minmax(0, 1fr); }
+  .about-layout { grid-template-areas: "copy" "portrait"; }
   .section-heading > a { justify-self: start; }
   .practice-grid, .booking-grid { grid-template-columns: minmax(0, 1fr); gap: 1.2rem; }
   .practice { padding-top: 1.1rem; }
